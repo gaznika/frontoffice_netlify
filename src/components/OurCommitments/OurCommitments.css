@@ -1,0 +1,88 @@
+.our-commitments {
+  padding: 5rem 0;
+  background-color: hsl(var(--background));
+}
+
+.our-commitments__header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.our-commitments__title {
+  font-size: 2.25rem;
+  font-weight: bold;
+  color: hsl(var(--foreground));
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .our-commitments__title {
+    font-size: 3rem;
+  }
+}
+
+.our-commitments__subtitle {
+  font-size: 1.25rem;
+  color: hsl(var(--muted-foreground));
+  max-width: 32rem;
+  margin: 0 auto;
+}
+
+.our-commitments__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .our-commitments__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .our-commitments__grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.our-commitments__card {
+  text-align: center;
+  padding: 2rem;
+  border-radius: 1rem;
+  background-color: hsl(var(--card));
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+  transition: all 0.5s ease;
+}
+
+.our-commitments__card:hover {
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 10px 10px -5px rgb(0 0 0 / 0.04);
+}
+
+.our-commitments__icon {
+  width: 4rem;
+  height: 4rem;
+  background-color: hsl(var(--secondary));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  margin: 0 auto 1.5rem auto;
+  transition: transform 0.3s ease;
+}
+
+.our-commitments__card:hover .our-commitments__icon {
+  transform: scale(1.1);
+}
+
+.our-commitments__card-title {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: hsl(var(--foreground));
+  margin-bottom: 1rem;
+}
+
+.our-commitments__description {
+  color: hsl(var(--muted-foreground));
+}

@@ -1,0 +1,113 @@
+.our-solutions {
+  padding: 5rem 0;
+  background-color: hsl(var(--muted) / 0.3);
+}
+
+.our-solutions__header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.our-solutions__title {
+  font-size: 2.25rem;
+  font-weight: bold;
+  color: hsl(var(--foreground));
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .our-solutions__title {
+    font-size: 3rem;
+  }
+}
+
+.our-solutions__subtitle {
+  font-size: 1.25rem;
+  color: hsl(var(--muted-foreground));
+  max-width: 48rem;
+  margin: 0 auto;
+}
+
+.our-solutions__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+@media (min-width: 768px) {
+  .our-solutions__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .our-solutions__grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.our-solutions__card {
+  background-color: hsl(var(--card));
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+  transition: all 0.5s ease;
+}
+
+.our-solutions__card:hover {
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 10px 10px -5px rgb(0 0 0 / 0.04);
+}
+
+.our-solutions__icon {
+  width: 4rem;
+  height: 4rem;
+  background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--secondary)));
+  border-radius: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  margin-bottom: 1.5rem;
+  transition: transform 0.3s ease;
+}
+
+.our-solutions__card:hover .our-solutions__icon {
+  transform: scale(1.1);
+}
+
+.our-solutions__card-title {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: hsl(var(--foreground));
+  margin-bottom: 1rem;
+}
+
+.our-solutions__description {
+  color: hsl(var(--muted-foreground));
+  margin-bottom: 1.5rem;
+}
+
+.our-solutions__benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.our-solutions__benefit {
+  font-size: 0.875rem;
+  color: hsl(var(--foreground));
+  display: flex;
+  align-items: center;
+}
+
+.our-solutions__benefit::before {
+  content: '✓';
+  color: hsl(var(--secondary));
+  font-weight: bold;
+  margin-right: 0.5rem;
+}
+
+.our-solutions__cta {
+  text-align: center;
+}

@@ -1,0 +1,114 @@
+.sdg-contributions {
+  padding: 5rem 0;
+  background-color: hsl(var(--muted) / 0.3);
+}
+
+.sdg-contributions__header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.sdg-contributions__title {
+  font-size: 2.25rem;
+  font-weight: bold;
+  color: hsl(var(--foreground));
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .sdg-contributions__title {
+    font-size: 3rem;
+  }
+}
+
+.sdg-contributions__subtitle {
+  font-size: 1.25rem;
+  color: hsl(var(--muted-foreground));
+  max-width: 48rem;
+  margin: 0 auto;
+}
+
+.sdg-contributions__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+@media (min-width: 768px) {
+  .sdg-contributions__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .sdg-contributions__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.sdg-contributions__card {
+  background-color: hsl(var(--card));
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+  transition: all 0.5s ease;
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.sdg-contributions__card:hover {
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 10px 10px -5px rgb(0 0 0 / 0.04);
+}
+
+.sdg-contributions__number {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 1.25rem;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.sdg-contributions__card:hover .sdg-contributions__number {
+  transform: scale(1.1);
+}
+
+.sdg-contributions__content {
+  flex: 1;
+}
+
+.sdg-contributions__card-title {
+  font-size: 1.125rem;
+  font-weight: bold;
+  color: hsl(var(--foreground));
+  margin-bottom: 0.25rem;
+}
+
+.sdg-contributions__card-subtitle {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: hsl(var(--primary));
+  margin-bottom: 0.75rem;
+}
+
+.sdg-contributions__description {
+  color: hsl(var(--muted-foreground));
+  font-size: 0.875rem;
+}
+
+.sdg-contributions__footer {
+  text-align: center;
+}
+
+.sdg-contributions__footer-text {
+  font-size: 1.125rem;
+  color: hsl(var(--muted-foreground));
+  font-style: italic;
+}
