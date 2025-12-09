@@ -1,27 +1,62 @@
-# GazNika
+# GazNika Next.js
 
-Projet React + Vite + TypeScript + Tailwind (shadcn-ui).
+Site web de GazNika migré vers Next.js avec des composants simplifiés et des CSS lisibles.
 
-### Prérequis
-- Node.js LTS + npm
+## 🚀 Démarrage Rapide
 
-### Démarrer en développement
-```sh
+### Installation des dépendances
+
+```bash
 npm install
+```
+
+### Démarrage du serveur de développement
+
+```bash
 npm run dev
 ```
 
-Le serveur démarre par défaut sur: http://localhost:8080
+Ouvrez [http://localhost:3000](http://localhost:3000) dans votre navigateur.
 
-### Scripts utiles
-- `npm run dev` — lance le serveur Vite
-- `npm run build` — build de production
-- `npm run preview` — prévisualise le build
-- `npm run lint` — lint du code
+## 📁 Structure du Projet
 
-### Stack
-- Vite
-- React 18
-- TypeScript
-- Tailwind CSS
-- shadcn-ui
+```
+frontOffice-nextjs/
+├── app/                    # App Router Next.js
+│   ├── globals.css        # Styles globaux
+│   ├── layout.tsx         # Layout principal
+│   └── page.tsx           # Page d'accueil
+├── components/            # Composants React
+│   ├── Header.tsx
+│   ├── Hero.tsx
+│   ├── OurProducts.tsx
+│   └── ...
+├── public/               # Assets statiques
+│   └── images/          # Images du projet
+└── styles/              # Styles CSS
+```
+
+## 🎨 Fonctionnalités
+
+- ✅ Migration complète de React vers Next.js
+- ✅ Composants simplifiés et lisibles
+- ✅ CSS simple et modifiable
+- ✅ Structure organisée en dossiers
+- ✅ Responsive design
+- ✅ Animations CSS pures
+- ✅ TypeScript
+
+## 🛠️ Technologies Utilisées
+
+- **Next.js 14** - Framework React
+- **TypeScript** - Typage statique
+- **Tailwind CSS** - Framework CSS
+- **Lucide React** - Icônes
+- **CSS Modules** - Styles modulaires
+
+## 📝 Notes
+
+- Tous les composants utilisent des CSS simples et lisibles
+- Pas de dépendances complexes ou de bibliothèques UI lourdes
+- Code facilement modifiable et maintenable
+- Structure claire et organisée
